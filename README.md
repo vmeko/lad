@@ -1,6 +1,6 @@
 # lad
 
-The `mac11` branch targets Go 1.24.13 for Meko's macOS 11 build. It retains the existing logging API and dependency versions. Build, tests, and vet pass on Windows; native macOS integration is pending.
+The `mac11` branch uses Go 1.24.13 for Meko’s macOS 11 build. See the [macOS 11 build instructions](../meko/docs/MACOS11.md).
 
 `lad` is a small helper package for building [zap](https://pkg.go.dev/go.uber.org/zap) loggers with a clean, explicit API.
 
